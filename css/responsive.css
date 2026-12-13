@@ -1,0 +1,211 @@
+/* EduLearn Responsive Layouts — Mobile, Tablet & Desktop */
+
+/* Tablet (481px – 1100px) */
+@media (min-width: 481px) and (max-width: 1100px) {
+  .topbar-inner {
+    height: 74px;
+    padding: 0 28px;
+  }
+
+  .app-main {
+    padding: 28px 28px 0;
+  }
+
+  .brand {
+    font-size: 28px;
+  }
+
+  h2,
+  .section-heading {
+    font-size: 27px;
+  }
+
+  .thumbnail {
+    max-height: 360px;
+    border-radius: 22px;
+  }
+
+  .study-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .study-card {
+    aspect-ratio: 1.18 / 1;
+    border-radius: 20px;
+    font-size: 14.5px;
+  }
+
+  .study-card-icon-wrap {
+    width: 64px;
+    height: 64px;
+  }
+
+  .recommended-batches {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .batch-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile (<= 480px) */
+@media (max-width: 480px) {
+  body {
+    padding-bottom: max(28px, env(safe-area-inset-bottom));
+  }
+
+  .topbar-inner {
+    height: 64px;
+    padding: 0 16px;
+  }
+
+  .app-main {
+    padding: 20px 14px 0;
+  }
+
+  .brand {
+    font-size: 23px;
+  }
+
+  h2,
+  .section-heading {
+    font-size: clamp(21px, 5.6vw, 23px);
+    line-height: 1.2;
+    margin-bottom: 14px;
+  }
+
+  .course-container {
+    gap: 10px;
+    padding-bottom: 8px;
+  }
+
+  .thumbnail {
+    border-radius: 17px;
+    max-height: none;
+  }
+
+  .carousel-arrow {
+    display: none;
+  }
+
+  .carousel-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .hint {
+    font-size: 12px;
+    line-height: 1.45;
+  }
+
+  /* Balanced 2x2 grid for the 4 Study Zone cards on mobile */
+  .study-zone {
+    margin-top: 26px;
+  }
+
+  .study-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .study-card {
+    aspect-ratio: 1.45 / 1;
+    border-radius: 16px;
+    padding: 10px 8px;
+    font-size: 13px;
+    gap: 5px;
+  }
+
+  .study-card-icon-wrap {
+    width: 52px;
+    height: 52px;
+  }
+
+  .batches-for-you {
+    margin-top: 28px;
+  }
+
+  .recommended-batches {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .recommended-batch-card {
+    border-radius: 19px;
+  }
+
+  .recommended-batch-content {
+    padding: 12px 13px 14px;
+  }
+
+  .recommended-batch-title {
+    font-size: clamp(19px, 5vw, 22px);
+  }
+
+  .batch-target {
+    font-size: 14px;
+  }
+
+  .batch-current-price {
+    font-size: 23px;
+  }
+
+  .batch-buy-button {
+    min-height: 44px;
+    padding: 0 14px;
+    font-size: 14px;
+  }
+
+  .batch-details-button {
+    width: 44px;
+    height: 44px;
+    flex-basis: 44px;
+  }
+
+  .batch-list {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .batch-item {
+    min-height: 104px;
+    grid-template-columns: 116px minmax(0, 1fr) auto;
+    padding: 11px 12px;
+    gap: 12px;
+    border-radius: 18px;
+    font-size: 15.5px;
+  }
+
+  .batch-thumb {
+    width: 116px;
+    height: 78px;
+  }
+
+  .chat-page {
+    height: calc(100dvh - 114px);
+    min-height: 380px;
+  }
+
+  .chat-bubble {
+    max-width: 88%;
+  }
+}
+
+/* Extra-small Mobile (<= 360px) */
+@media (max-width: 360px) {
+  .batch-item {
+    grid-template-columns: 96px minmax(0, 1fr) auto;
+    gap: 10px;
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .batch-thumb {
+    width: 96px;
+    height: 68px;
+  }
+}

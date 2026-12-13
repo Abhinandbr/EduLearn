@@ -1,0 +1,313 @@
+/* EduLearn Base Styles, Topbar & Navigation */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0 0 36px;
+  font-family: var(--font-sans);
+  background: var(--bg-body);
+  color: var(--text-primary);
+  transition: background 180ms ease, color 180ms ease;
+}
+
+img {
+  max-width: 100%;
+}
+
+button {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-indigo);
+  outline-offset: 2px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Top Navigation Bar */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--surface-topbar);
+  border-bottom: 1px solid var(--border-topbar);
+}
+
+.topbar-inner {
+  max-width: var(--container-max);
+  height: var(--topbar-height);
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.app-main {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 24px 20px 0;
+}
+
+/* Animated Brand Wordmark (clickable home button) */
+.brand-button {
+  border: 0;
+  padding: 4px 2px;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.brand {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 24px;
+  line-height: 1;
+  font-weight: 900;
+  letter-spacing: -0.9px;
+  color: transparent;
+  background: linear-gradient(
+    108deg,
+    #20243a 0%,
+    #20243a 35%,
+    #5965d8 43%,
+    #5965d8 48%,
+    #ffffff 50%,
+    #aeb8ff 53%,
+    #5965d8 58%,
+    #20243a 68%,
+    #20243a 100%
+  );
+  background-size: 240% 100%;
+  background-position: 100% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: edulearnLogoShine 6s ease-in-out infinite;
+}
+
+body.dark-mode .brand {
+  background: linear-gradient(
+    108deg,
+    #f2f3fa 0%,
+    #f2f3fa 35%,
+    #9ba5ff 43%,
+    #9ba5ff 48%,
+    #ffffff 50%,
+    #c9d0ff 53%,
+    #9ba5ff 58%,
+    #f2f3fa 68%,
+    #f2f3fa 100%
+  );
+  background-size: 240% 100%;
+  background-position: 100% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.brand span {
+  color: inherit;
+}
+
+@keyframes edulearnLogoShine {
+  0% { background-position: 100% 0; }
+  100% { background-position: -140% 0; }
+}
+
+/* Top Actions */
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.theme-button,
+.menu-button {
+  width: 42px;
+  height: 42px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--surface-subtle);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: background 180ms ease, transform 180ms ease, color 180ms ease;
+}
+
+.theme-button {
+  display: grid;
+  place-items: center;
+}
+
+.theme-button:hover,
+.menu-button:hover,
+.back-button:hover {
+  background: var(--surface-subtle-hover);
+}
+
+.theme-button:active,
+.menu-button:active {
+  transform: scale(0.95);
+}
+
+.theme-button svg {
+  width: 20px;
+  height: 20px;
+}
+
+.menu-wrap {
+  position: relative;
+}
+
+.menu-button {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+.menu-button span {
+  display: block;
+  width: 18px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--text-secondary);
+  transition: transform 220ms ease, opacity 180ms ease;
+}
+
+.menu-button[aria-expanded="true"] span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.menu-button[aria-expanded="true"] span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-button[aria-expanded="true"] span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* Dropdown Settings Menu */
+.settings-menu {
+  position: absolute;
+  top: 52px;
+  right: 0;
+  width: 184px;
+  padding: 7px;
+  background: var(--surface-card);
+  border: 1px solid var(--border-topbar);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-menu);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-8px) scale(0.97);
+  transform-origin: top right;
+  transition: opacity 180ms ease, transform 180ms ease, visibility 180ms;
+  z-index: 30;
+}
+
+.settings-menu.open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+}
+
+.settings-menu button {
+  width: 100%;
+  border: 0;
+  border-radius: 9px;
+  padding: 12px 11px;
+  text-align: left;
+  background: transparent;
+  color: var(--text-secondary);
+  font: 500 14px var(--font-sans);
+  cursor: pointer;
+  transition: background 150ms ease;
+}
+
+.settings-menu button:hover,
+.settings-menu button:focus-visible {
+  background: var(--surface-subtle);
+  outline: none;
+}
+
+.back-button {
+  border: 0;
+  background: var(--surface-subtle);
+  color: var(--text-secondary);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  font: 600 14px var(--font-sans);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 180ms ease;
+}
+
+/* Headings */
+h2 {
+  margin: 0 0 18px;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: var(--text-heading);
+}
+
+.section-heading {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.85px;
+  line-height: 1.15;
+  color: var(--text-heading);
+}
+
+/* Toast Notification */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%) translateY(16px);
+  max-width: calc(100vw - 32px);
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: #20243a;
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 500;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 200ms ease, transform 200ms ease, visibility 200ms;
+  z-index: 50;
+}
+
+body.dark-mode .toast {
+  background: #eef0f7;
+  color: #191f30;
+}
+
+.toast.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand {
+    animation: none;
+  }
+  .course-container {
+    scroll-behavior: auto;
+  }
+  .thumbnail,
+  .settings-menu,
+  .menu-button span {
+    transition: none;
+  }
+}

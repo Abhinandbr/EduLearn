@@ -1,0 +1,135 @@
+/* EduLearn Design Tokens — Light & Dark Themes */
+:root {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+
+  /* Core surfaces */
+  --bg-body: #f5f6fa;
+  --surface-topbar: #ffffff;
+  --surface-card: #ffffff;
+  --surface-subtle: #f2f3f8;
+  --surface-subtle-hover: #e9ebf5;
+  --surface-chat-bg: #f7f8fc;
+  --surface-chat-header: #fafbff;
+  --surface-input: #f7f8fc;
+  --surface-hover-row: #f8f9fd;
+  --surface-thumb-placeholder: #e7e9f2;
+
+  /* Borders & shadows */
+  --border-topbar: #e9eaf0;
+  --border-card: #dfe2e8;
+  --border-study: #d7d7d7;
+  --border-study-hover: #b9b9b9;
+  --border-batch: #d7d9df;
+  --border-batch-hover: #b9bdc7;
+  --border-subtle: #e7e9f0;
+  --border-divider: #eef0f5;
+  --border-input: #dfe2ec;
+  --border-pill: #c9cbd0;
+  --border-details-btn: #d5d8dd;
+  --shadow-menu: 0 12px 32px rgba(30, 35, 70, 0.14);
+  --shadow-card: 0 4px 14px rgba(30, 35, 70, 0.06);
+  --shadow-batch: 0 2px 7px rgba(30, 35, 70, 0.035);
+  --shadow-batch-hover: 0 5px 14px rgba(30, 35, 70, 0.07);
+  --shadow-profile: 0 5px 18px rgba(30, 35, 70, 0.05);
+  --shadow-chat: 0 8px 24px rgba(30, 35, 70, 0.06);
+
+  /* Text colors */
+  --text-heading: #20243a;
+  --text-primary: #222222;
+  --text-secondary: #30354b;
+  --text-muted: #697086;
+  --text-hint: #666666;
+  --text-soft: #7b8194;
+  --text-faint: #858ba0;
+  --text-batch-title: #20242b;
+  --text-batch-meta: #4c515b;
+  --text-batch-status: #424750;
+  --text-old-price: #858990;
+  --text-chevron: #969ba6;
+
+  /* Brand & semantic accents */
+  --accent-indigo: #5965d8;
+  --accent-indigo-hover: #4854c5;
+  --accent-indigo-soft: #eef0ff;
+  --accent-indigo-avatar: #e7e9ff;
+  --accent-indigo-chip: #515dc5;
+  --accent-indigo-chip-border: #dfe2f3;
+  --accent-orange: #e47b32;
+  --accent-crimson: #c43b4b;
+  --accent-green: #21834d;
+  --badge-active-bg: #e1f7e9;
+  --badge-active-text: #167342;
+  --btn-buy-bg: #202428;
+  --btn-buy-text: #ffffff;
+  --btn-details-bg: #ffffff;
+  --btn-details-text: #202428;
+  --switch-track: #cbd0dc;
+
+  /* Radii */
+  --radius-sm: 11px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 22px;
+
+  /* Layout */
+  --topbar-height: 68px;
+  --container-max: 1200px;
+}
+
+body.dark-mode {
+  --bg-body: #111522;
+  --surface-topbar: #191f30;
+  --surface-card: #20283a;
+  --surface-subtle: #282f43;
+  --surface-subtle-hover: #343d55;
+  --surface-chat-bg: #141a29;
+  --surface-chat-header: #20283a;
+  --surface-input: #151c2c;
+  --surface-hover-row: #273148;
+  --surface-thumb-placeholder: #252e43;
+
+  --border-topbar: #2b3246;
+  --border-card: #354057;
+  --border-study: #354057;
+  --border-study-hover: #536185;
+  --border-batch: #354057;
+  --border-batch-hover: #536185;
+  --border-subtle: #30394e;
+  --border-divider: #30394e;
+  --border-input: #3a455e;
+  --border-pill: #586176;
+  --border-details-btn: #46516a;
+  --shadow-menu: 0 12px 32px rgba(0, 0, 0, 0.38);
+  --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.24);
+  --shadow-batch: 0 2px 8px rgba(0, 0, 0, 0.22);
+  --shadow-batch-hover: 0 6px 16px rgba(0, 0, 0, 0.32);
+  --shadow-profile: 0 5px 18px rgba(0, 0, 0, 0.22);
+  --shadow-chat: 0 8px 24px rgba(0, 0, 0, 0.28);
+
+  --text-heading: #f2f3fa;
+  --text-primary: #eef0f7;
+  --text-secondary: #eef0f7;
+  --text-muted: #aab1c2;
+  --text-hint: #aab1c2;
+  --text-soft: #aab1c2;
+  --text-faint: #9da6bc;
+  --text-batch-title: #f2f3fa;
+  --text-batch-meta: #d2d6e1;
+  --text-batch-status: #d2d6e1;
+  --text-old-price: #9ca4b8;
+  --text-chevron: #aab1c2;
+
+  --accent-indigo-soft: #30395a;
+  --accent-indigo-avatar: #2a3356;
+  --accent-indigo-chip: #c5caff;
+  --accent-indigo-chip-border: #3a455e;
+  --accent-green: #4ade80;
+  --badge-active-bg: #174b35;
+  --badge-active-text: #a9f0c5;
+  --btn-buy-bg: #eef0f7;
+  --btn-buy-text: #20283a;
+  --btn-details-bg: #252e43;
+  --btn-details-text: #f2f3fa;
+  --switch-track: #414c66;
+}
